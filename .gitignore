@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+CSC450-Week5-CT
+*.o
+*.out
+*.exe
+*.dSYM/
+CSC450-mod5-reverse.txt
+
+# VSCode settings
+.vscode/
+
+# Docs and screenshots (local use only)
+*.docx
+*.png
+*.jpg
+*.jpeg
